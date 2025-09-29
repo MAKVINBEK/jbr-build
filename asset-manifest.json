@@ -1,0 +1,41 @@
+{
+  "files": {
+    "main.css": "/static/css/main.45c51281.css",
+    "main.js": "/static/js/main.a9f37f77.js",
+    "static/js/451.9eb48e6f.chunk.js": "/static/js/451.9eb48e6f.chunk.js",
+    "static/media/dogovor.jpg": "/static/media/dogovor.33e94c691fff83fd6450.jpg",
+    "static/media/live.png": "/static/media/live.bb369bd8931852ba59d4.png",
+    "static/media/dispatcher.jpg": "/static/media/dispatcher.13b798d6ec4d62e3e4d2.jpg",
+    "static/media/manrope-medium.otf": "/static/media/manrope-medium.816019219d026d1bd357.otf",
+    "static/media/logo4.png": "/static/media/logo4.2f2dd6f4262856b2f4a9.png",
+    "static/media/donat.png": "/static/media/donat.f2cd7a3f5177562acb92.png",
+    "static/media/news1.png": "/static/media/news1.3d2ea4f5c89e8f9d6e79.png",
+    "static/media/contract2.png": "/static/media/contract2.19011247a5fde7428156.png",
+    "static/media/email.png": "/static/media/email.a96a9939ff9b4f47edd4.png",
+    "static/media/optimabank.jpg": "/static/media/optimabank.6bbba04da9c5b9504403.jpg",
+    "static/media/helpendBaby2.png": "/static/media/helpendBaby2.07ed0f21e2c2adffe013.png",
+    "static/media/logo3.png": "/static/media/logo3.f58fab9e99604b025c31.png",
+    "static/media/helpendBaby4.png": "/static/media/helpendBaby4.ef40caa81f6713004547.png",
+    "static/media/news3.png": "/static/media/news3.20a7a93abfcc5b113d9d.png",
+    "static/media/telephone.png": "/static/media/telephone.980a114399160bf5317a.png",
+    "static/media/logo6.png": "/static/media/logo6.b1e3a726335ead9f8325.png",
+    "static/media/logo5.png": "/static/media/logo5.12fb45fa9b45512a16d1.png",
+    "static/media/helpendBaby3.png": "/static/media/helpendBaby3.a42dadc1c53c8d7f4dc3.png",
+    "static/media/helpendBaby1.png": "/static/media/helpendBaby1.506006ae50116fdbc29a.png",
+    "static/media/helpendBaby7.png": "/static/media/helpendBaby7.40b07bdd08d000fa0457.png",
+    "static/media/helpendBaby8.png": "/static/media/helpendBaby8.969cfe452e74c57b4c86.png",
+    "static/media/helpendBaby6.png": "/static/media/helpendBaby6.e6645062c40b7f1c63ad.png",
+    "static/media/news.png": "/static/media/news.a889528a5c65955c7a3d.png",
+    "static/media/helpBaby7.png": "/static/media/helpBaby7.2d582c092907e6416603.png",
+    "static/media/obank.webp": "/static/media/obank.06acd4e282bc90538f7a.webp",
+    "static/media/mbank.webp": "/static/media/mbank.32b39a8c4ec646c7d63c.webp",
+    "index.html": "/index.html",
+    "main.45c51281.css.map": "/static/css/main.45c51281.css.map",
+    "main.a9f37f77.js.map": "/static/js/main.a9f37f77.js.map",
+    "451.9eb48e6f.chunk.js.map": "/static/js/451.9eb48e6f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.45c51281.css",
+    "static/js/main.a9f37f77.js"
+  ]
+}
